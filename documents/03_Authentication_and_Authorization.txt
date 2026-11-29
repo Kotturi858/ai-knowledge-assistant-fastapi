@@ -1,0 +1,14 @@
+================================================================================
+SECURITY STANDARD: AUTHENTICATION & AUTHORIZATION (SVC-AUTH-03)
+Classification: Internal Engineering | Author: Priya Nair (Head of AppSec) | Effective: Sept 2026
+================================================================================
+
+--- 1. Identity Provider & Token Architecture ---
+VeloCart uses a custom OAuth 2.1 / OpenID Connect (OIDC) provider deployed on Kubernetes. Access tokens are short-lived JWTs (RS256 signed, 15-minute expiry) containing `sub`, `tenant_id`, `roles`, and `device_fingerprint` claims. Refresh tokens are opaque 256-bit strings stored in HttpOnly, Secure, SameSite=Strict cookies with a 14-day sliding expiration and automatic rotation on every use.
+
+--- 2. Role-Based & Attribute-Based Access Control (RBAC/ABAC) ---
+Platform roles include: `customer_standard`, `customer_vip` (VeloPlus members), `merchant_admin`, `warehouse_operator`, `support_tier1`, `support_tier2`, and `super_admin`. Fine-grained permissions are evaluated via Open Policy Agent (OPA) sidecars. For example, `support_tier1` agents can issue refunds up to $75.00 USD without manager approval; anything above $75.00 requires `support_tier2` elevation and hardware MFA.
+
+--- 3. Service-to-Service Auth ---
+All internal microservice communication over gRPC enforces mutual TLS (mTLS) managed by Istio service mesh, with SPIFFE IDs rotated every 6 hours.
+

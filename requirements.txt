@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+openai
+python-dotenv
+pydantic-settings
+pymupdf
+python-multipart
+langchain-text-splitters
+tiktoken
+numpy
+rank-bm25
+sentence-transformers
+ragas

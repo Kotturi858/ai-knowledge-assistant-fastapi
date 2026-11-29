@@ -1,0 +1,299 @@
+NORTHSTAR TECHNOLOGIES EMPLOYEE IT SUPPORT AND WORKPLACE POLICY HANDBOOK
+Version: 1.0 Effective date: 1 January 2026
+
+IMPORTANT NOTE Northstar Technologies is a fictional company created for
+learning and testing an enterprise RAG application. All names, policies,
+contact details, and procedures in this document are fictional.
+
+1.  EMPLOYEE LEAVE POLICY
+
+1.1 Annual leave Full-time employees receive 18 days of annual leave per
+calendar year. Annual leave is credited on 1 January. Employees who join
+during the year receive a prorated balance based on their joining date.
+
+1.2 Sick leave Employees receive 10 days of sick leave per calendar
+year. Sick leave may be used for personal illness or medical
+appointments. A medical certificate is required when an employee takes
+more than three consecutive working days of sick leave.
+
+1.3 Casual leave Employees receive 6 days of casual leave per calendar
+year. Casual leave is intended for short-notice personal matters.
+Employees should inform their manager as soon as reasonably possible.
+
+1.4 Leave approval Employees must submit planned annual leave through
+the People Portal at least five working days before the first day of
+leave. The reporting manager approves or rejects the request in the
+portal. A leave request is not approved merely because it has been
+submitted.
+
+For emergencies, employees should notify their manager directly and
+submit the leave request in the People Portal as soon as they are able.
+
+1.5 Carry-forward A maximum of 5 unused annual leave days may be carried
+into the next calendar year. Sick leave and casual leave cannot be
+carried forward. Unused leave above the annual leave carry-forward limit
+expires at the end of the year.
+
+1.6 Public holidays The company publishes its holiday calendar in the
+People Portal at the beginning of each calendar year. Holiday dates may
+differ by office location. Employees should check the calendar
+applicable to their registered office.
+
+2.  LAPTOP AND DEVICE POLICY
+
+2.1 Company-issued laptops Employees receive a company-issued laptop
+based on their role and project requirements. Employees must use the
+assigned device for company work. Personal laptops must not be used to
+access internal production systems unless an approved exception has been
+granted by IT Security.
+
+2.2 Device protection Employees must keep their laptop operating system
+and company security software up to date. Employees must lock their
+screen whenever they leave their workstation. Company laptops must not
+be left unattended in public places.
+
+2.3 Lost or stolen devices A lost or stolen company device must be
+reported to the IT Service Desk and the employee’s manager immediately.
+The employee should provide the device asset tag, last known location,
+and approximate time of loss if known. IT Security may remotely lock or
+wipe the device to protect company information.
+
+2.4 Hardware repairs Employees must not open, repair, or replace
+internal laptop components themselves. Hardware problems must be
+reported through the IT Service Desk. The service desk will arrange
+diagnosis and repair.
+
+2.5 Returning equipment Employees changing roles or leaving the company
+must return assigned devices and accessories according to the
+instructions from IT Asset Management. The standard return checklist
+includes the laptop, charger, docking station, access card, and any
+other equipment recorded against the employee.
+
+3.  PASSWORD AND MULTI-FACTOR AUTHENTICATION POLICY
+
+3.1 Password requirements Passwords must contain at least 14 characters.
+Employees should use unique passwords for company accounts and must not
+reuse their company password on personal websites. Passwords must not be
+shared with colleagues, managers, or IT support personnel.
+
+3.2 Multi-factor authentication Multi-factor authentication (MFA) is
+mandatory for email, VPN, cloud applications, and administrative tools.
+Employees must register at least two approved authentication methods
+where supported: an authenticator application and a hardware security
+key.
+
+3.3 Password reset Employees who forget their password should use the
+company Password Reset Portal. The portal is available from the internal
+employee homepage. Identity verification is required before a password
+can be reset.
+
+3.4 Suspected compromise If an employee suspects that their password has
+been exposed, they must reset it immediately using the Password Reset
+Portal and contact the IT Security team. If the employee cannot access
+the portal, they must call the IT Service Desk and request an urgent
+security escalation.
+
+3.5 Prohibited practices Employees must not approve an MFA request they
+did not initiate. They must not share one-time passcodes, recovery
+codes, or authentication links. Repeated unexpected MFA prompts must be
+reported to IT Security.
+
+4.  VPN AND NETWORK TROUBLESHOOTING
+
+4.1 VPN access Remote employees must connect through the Northstar
+Secure Access VPN before accessing internal applications. MFA is
+required when connecting. VPN access is provisioned through the Access
+Management Portal after manager approval.
+
+4.2 Basic connection checks If the VPN does not connect, employees
+should: - Confirm that the device has an active internet connection. -
+Check that the system date and time are correct. - Restart the VPN
+client. - Confirm that the correct company username is being used. -
+Complete the MFA prompt only if they initiated the connection.
+
+4.3 VPN error: authentication failed First, verify the username and
+password by signing in to the Password Reset Portal. If the password
+works but VPN authentication still fails, check whether the account is
+locked. Contact the IT Service Desk if the account remains locked or the
+error continues.
+
+4.4 VPN error: gateway unavailable Check the internet connection and
+retry after two minutes. If the issue persists, check the IT Status Page
+for a reported VPN outage. If no outage is listed, contact the IT
+Service Desk and include the error message and the time it occurred.
+
+4.5 Public Wi-Fi Employees should avoid accessing sensitive company
+systems over unsecured public Wi-Fi. If public Wi-Fi is unavoidable,
+connect to the company VPN before opening internal applications.
+Employees must never bypass certificate warnings.
+
+4.6 Network outage If multiple employees at the same office cannot
+access the network, report the issue as a possible site-wide outage.
+Include the office location, affected floor if known, approximate start
+time, and examples of affected services.
+
+5.  SOFTWARE ACCESS AND APPLICATION REQUESTS
+
+5.1 Requesting software Employees must request new software through the
+Software Catalog in the Access Management Portal. The request must
+include the business purpose, application name, required access level,
+and project or cost-center details where applicable.
+
+5.2 Approval process The employee’s manager reviews the business
+justification. IT reviews compatibility, licensing, and security
+requirements. Some applications also require approval from the
+application owner. Approval from a manager alone does not guarantee that
+software will be installed.
+
+5.3 Installation Only software distributed through the company Software
+Center or installed by IT is permitted on company laptops. Employees
+must not download cracked software, disable endpoint protection, or use
+personal administrator accounts to bypass installation controls.
+
+5.4 Access removal When an employee changes projects or no longer needs
+an application, the employee’s manager should request removal of
+unnecessary access through the Access Management Portal. Access is
+reviewed periodically by application owners.
+
+5.5 Urgent access Urgent access requests must still be submitted through
+the Access Management Portal. The requester should select the urgent
+priority and explain the business impact. The IT Service Desk can help
+route the request but cannot bypass required security approvals.
+
+6.  IT SUPPORT AND ESCALATION
+
+6.1 IT Service Desk The IT Service Desk is the first point of contact
+for laptop issues, account access, VPN problems, approved software
+installation, and general technical support.
+
+Contact details: - Email: servicedesk@northstar.example - Phone:
++1-555-0100 - Support portal: https://support.northstar.example -
+Standard support hours: Monday to Friday, 8:00 AM to 6:00 PM local
+office time
+
+These contact details are fictional and are provided only for RAG
+testing.
+
+6.2 Ticket information When creating a support ticket, employees should
+include: - A short description of the problem. - The affected
+application or device. - The exact error message, if available. - The
+approximate time the issue began. - Troubleshooting steps already
+attempted. - A screenshot, provided it contains no passwords, one-time
+codes, or other secrets.
+
+6.3 Priority levels Priority 1 (Critical): A major business service is
+unavailable for a large group of employees, or a confirmed security
+incident is affecting company operations. The employee should call the
+IT Service Desk and create a ticket. The on-call support lead is engaged
+immediately.
+
+Priority 2 (High): A business-critical application is unavailable for a
+team, or an employee cannot perform essential work and has no reasonable
+workaround. The employee should create a high-priority ticket and notify
+their manager.
+
+Priority 3 (Normal): A single employee has a non-critical issue, or a
+workaround is available. The employee should create a standard support
+ticket.
+
+Priority 4 (Low): General questions, routine requests, or minor issues
+that do not prevent work. The employee should use the support portal.
+
+6.4 Escalation If a Priority 1 issue is not acknowledged within 15
+minutes, the employee should call the IT Service Desk again and
+explicitly request the on-call support lead. For a Priority 2 issue that
+has no update after four business hours, the employee should add an
+update to the ticket and ask the service desk to escalate it to the
+relevant application support team.
+
+6.5 Security incidents Suspected phishing, malware, unauthorized access,
+lost devices, or accidental disclosure of company information must be
+reported immediately to IT Security through the Service Desk. Employees
+should not investigate suspected malware themselves or forward
+suspicious attachments to colleagues.
+
+7.  EMAIL AND PHISHING AWARENESS
+
+7.1 Recognizing phishing Warning signs include unexpected attachments,
+urgent requests for payment or credentials, unfamiliar sender addresses,
+mismatched links, and messages that pressure employees to bypass normal
+approval procedures.
+
+7.2 Reporting suspicious email Employees should use the Report Phishing
+button in the company email client. If the button is unavailable,
+forward the message as an attachment to phishing@northstar.example. Do
+not click links, open attachments, or reply to the suspicious message.
+
+7.3 Accidental interaction If an employee clicks a suspicious link or
+enters credentials on a suspicious page, they must contact the IT
+Service Desk immediately and request an IT Security escalation. They
+should also reset their password using a trusted device if instructed by
+IT Security.
+
+7.4 Sensitive information Employees must not send passwords, MFA codes,
+recovery codes, or confidential customer data through ordinary email.
+Sensitive files must be shared using company-approved storage and access
+controls.
+
+8.  WORKING HOURS AND REMOTE WORK TECHNOLOGY
+
+8.1 Remote work equipment Employees approved for remote work may receive
+a laptop, headset, and other equipment based on role requirements.
+Additional equipment requires manager approval and an IT Asset
+Management request.
+
+8.2 Video meetings Employees should use the company-approved meeting
+application for internal meetings. Meeting recordings must be stored in
+approved company storage and shared only with authorized participants.
+
+8.3 Printing Employees should avoid printing confidential information at
+home. If printing is necessary and approved, documents must be stored
+securely and disposed of using a cross-cut shredder when no longer
+required.
+
+8.4 Remote support IT support personnel may request a remote support
+session through the company-approved remote assistance tool. Employees
+should verify that the support ticket exists before accepting a remote
+session. Employees must not share their screen with an unknown caller
+who claims to be from IT.
+
+9.  COMMON QUESTIONS AND ANSWERS
+
+Q: How many annual leave days does a full-time employee receive? A:
+Full-time employees receive 18 days of annual leave per calendar year.
+
+Q: Can unused sick leave be carried into the next year? A: No. Sick
+leave cannot be carried forward.
+
+Q: How much annual leave can be carried forward? A: A maximum of 5
+unused annual leave days can be carried into the next calendar year.
+
+Q: Where should I request new software? A: Submit the request through
+the Software Catalog in the Access Management Portal.
+
+Q: Who should I contact if my company laptop is stolen? A: Immediately
+report it to the IT Service Desk and your manager.
+
+Q: What should I do if I receive an MFA prompt I did not initiate? A: Do
+not approve it. Report the unexpected prompt to IT Security.
+
+Q: What is the first step if the VPN says gateway unavailable? A: Check
+the internet connection and retry after two minutes. If the issue
+persists, check the IT Status Page.
+
+Q: How do I report a phishing email? A: Use the Report Phishing button
+in the company email client. If unavailable, forward it as an attachment
+to phishing@northstar.example.
+
+Q: What is the support phone number? A: +1-555-0100.
+
+Q: What happens if a manager approves a software request? A: IT must
+still review compatibility, licensing, and security requirements. Some
+applications also require application-owner approval.
+
+10. INFORMATION NOT COVERED BY THIS HANDBOOK
+
+This handbook does not specify employee salary, bonus eligibility,
+insurance coverage, expense reimbursement limits, performance ratings,
+or customer-specific production procedures. Employees should contact the
+relevant People, Finance, or project operations team for those topics.
