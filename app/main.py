@@ -16,6 +16,7 @@ from app.services.vector_store import VectorStore
 from app.services.rag_service import RAGService
 from app.services.bm25_service import BM25Service
 from app.services.hybrid_search_service import HybridSearchService
+from app.services.parent_child_ingestion_service import ParentChildIngestionService
 
 rag_service = RAGService()
 bm25_service = BM25Service()
@@ -215,38 +216,37 @@ async def ingest_document(
 
         documents = load_document(str(file_path))
         
-        chunker = TextChunker(
-            chunk_size=500,
-            chunk_overlap=75
-        )
+        parent_child_service = ParentChildIngestionService()
 
-        chunks = chunker.split_documents(documents)
+        metadata = {
+            "department": department,
+            "document_type": document_type,
+            "region": region,
+            "access_level": access_level
+        }
 
-        for chunk in chunks:
-            chunk["metadata"].update({
-                "department": department,
-                "document_type": document_type,
-                "region": region,
-                "access_level": access_level
-            })
+        total_parents = 0
+        total_children = 0
 
-        texts = [chunk["content"] for chunk in chunks]
+        for document in documents:
 
-        embedding_service = EmbeddingService()
-        embeddings = embedding_service.generate_embeddings(texts)
+            result = parent_child_service.ingest(
+                text=document["content"],
+                source=file.filename,
+                page=document.get("page"),
+                metadata={
+                    **metadata,
+                    **document.get("metadata", {})
+                }
+            )
 
-        stored_count = vector_store.add_chunks(
-            chunks,
-            embeddings,
-            embedding_service.model,
-            chunk_config=f"{chunker.chunk_size}_{chunker.chunk_overlap}"
-        )
+            total_parents += result["parents"]
+            total_children += result["children"]
 
         return {
             "filename": file.filename,
-            "chunks_created": len(chunks),
-            "chunks_stored": stored_count,
-            "embedding_dimensions": len(embeddings[0]) if embeddings else 0
+            "parents_created": total_parents,
+            "children_created": total_children
         }
 
     except Exception as e:
@@ -283,6 +283,7 @@ class AskRequest(BaseModel):
 @app.post("/ask")
 async def ask_question(request: AskRequest):
     try:
+        print(f"Received question: {request.question} with top_k={request.top_k}")
         return rag_service.generate_answer(
             question=request.question,
             top_k=request.top_k

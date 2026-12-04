@@ -42,10 +42,11 @@ We'll build this in 7 stages. Check off each item as it is completed.
 
 - [x] Query rewriting
 - [x] Query expansion
-- [ ] Multi-query retrieval
-- [ ] Contextual retrieval
-- [ ] Parent-child chunking
-- [ ] Context compression
+- [x] Multi-query retrieval
+- [x] HyDE
+- [x] Context compression
+- [x] Parent-child retrieval (chunking)
+- [x] Advanced retrieval strategies
 
 **Goal:** Handle complex questions and improve retrieval quality.
 

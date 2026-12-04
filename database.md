@@ -100,3 +100,29 @@ LIMIT %s
 The parameters are the query embedding twice, followed by `top_k`. The `<=>` operator measures cosine distance; ordering by ascending distance returns the closest matches first. The returned `similarity` is `1 - cosine distance`, so higher values indicate closer matches.
 
 The `%s` placeholders are bound by psycopg; these insert and search queries are intended to run through the Python service.
+
+## Parent documents
+
+### Create the parent documents table
+
+```sql
+CREATE TABLE document_parents (
+    id BIGSERIAL PRIMARY KEY,
+    content TEXT NOT NULL,
+    source VARCHAR(255) NOT NULL,
+    page INTEGER,
+    metadata JSONB DEFAULT '{}'::jsonb,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+```
+
+### Link chunks to parent documents
+
+```sql
+ALTER TABLE document_chunks
+ADD COLUMN parent_id BIGINT
+REFERENCES document_parents(id)
+ON DELETE CASCADE;
+```
+
+The `parent_id` column links a chunk to its parent document. Deleting a parent also deletes its linked chunks.
