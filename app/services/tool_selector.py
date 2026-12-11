@@ -12,6 +12,7 @@ class ToolSelector:
             api_key=settings.OPENAI_API_KEY
         )
 
+    
     def select_tools(self, question: str):
 
         available_tools = {
@@ -37,12 +38,18 @@ class ToolSelector:
         1. Select only tools from the available tools list.
         2. Use knowledge_base for company policies and procedures.
         3. Use asset_lookup for employee-specific device information.
-        4. Select multiple tools when the question requires them.
+        4. Select multiple tools when required.
         5. Do not select unnecessary tools.
+        6. Extract only the part of the user's question that
+        requires knowledge_base.
+        7. Do not include asset lookup tasks in knowledge_question.
+        8. If knowledge_base is not selected, return an empty
+        knowledge_question.
 
-        Return valid JSON in this format:
+        Return valid JSON:
         {{
-            "required_tools": ["knowledge_base"]
+            "required_tools": ["knowledge_base"],
+            "knowledge_question": "What should I do if my laptop is stolen?"
         }}
         """
 
@@ -51,7 +58,7 @@ class ToolSelector:
             messages=[
                 {
                     "role": "system",
-                    "content": "Select the minimum required enterprise tools."
+                    "content": "Select enterprise tools and extract focused tasks."
                 },
                 {
                     "role": "user",
@@ -66,14 +73,24 @@ class ToolSelector:
             response.choices[0].message.content
         )
 
-        selected_tools = result.get("required_tools", [])
-
-        # Validate LLM output against the permitted tools
         allowed_tools = set(available_tools.keys())
 
         selected_tools = [
-            tool for tool in selected_tools
+            tool for tool in result.get("required_tools", [])
             if tool in allowed_tools
         ]
 
-        return selected_tools or ["knowledge_base"]
+        selected_tools = selected_tools or ["knowledge_base"]
+
+        knowledge_question = result.get("knowledge_question", "").strip()
+
+        if "knowledge_base" not in selected_tools:
+            knowledge_question = ""
+
+        elif not knowledge_question:
+            knowledge_question = question
+
+        return {
+            "required_tools": selected_tools,
+            "knowledge_question": knowledge_question
+        }
